@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>edition · 回 fit 南 none</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="brand-line">回 fit 南 none</a>
+    <ul class="nav-row">
+      <li><a href="edition.html" class="active">edition</a></li>
+      <li><a href="about.html">about</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    <div class="edition-list" id="editionList"></div>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    const listContainer = document.getElementById('editionList');
+
+    // 移除中文字符、韩文字符和「・」
+    function cleanName(name) {
+      return name.replace(/[\u4e00-\u9fa5\uAC00-\uD7AF・]/g, '').trim();
+    }
+
+    // 特例：保留中文的团体名
+    const SPECIAL_GROUP_NAMES = ["慢龙 duo"];
+
+    // 先插入预告行（放在 #53 之前）
+    const soonDiv = document.createElement('div');
+    soonDiv.className = 'soon-label';
+    soonDiv.textContent = 'soon: anne-f jacques & ryoko akama, carl stone, tim olive and more';
+    listContainer.appendChild(soonDiv);
+
+    // 空一行（用一个空的 div 作为间隔）
+    const spacerDiv = document.createElement('div');
+    spacerDiv.className = 'soon-spacer';
+    listContainer.appendChild(spacerDiv);
+
+    // 然后遍历数据
+    editionsData.forEach(item => {
+      const div = document.createElement('div');
+
+      if (item.isSpecial) {
+        div.className = 'edition-special';
+        div.textContent = item.label;
+      } else {
+        // 普通条目（包括 #53 及以后）
+        let displayNames = [];
+        if (item.lineup && item.lineup.length > 0) {
+          item.lineup.forEach(name => {
+            const cleaned = cleanName(name);
+            if (cleaned) displayNames.push(cleaned);
+          });
+        }
+        if (item.groupName) {
+          let cleaned;
+          if (SPECIAL_GROUP_NAMES.includes(item.groupName)) {
+            cleaned = item.groupName;
+          } else {
+            cleaned = cleanName(item.groupName);
+          }
+          if (cleaned) displayNames.push(cleaned);
+        }
+        const lineupEn = displayNames.length > 0 ? displayNames.join(', ') : '（暂无阵容）';
+        div.className = 'edition-item';
+        let nowHtml = '';
+        if (item.showNow) {
+          nowHtml = ' <span class="now-label">← now</span>';
+        }
+        div.innerHTML = `<a href="detail.html?id=${item.id}">#${item.id} ${lineupEn}</a>${nowHtml}`;
+      }
+
+      listContainer.appendChild(div);
+    });
+  </script>
+</body>
+</html>

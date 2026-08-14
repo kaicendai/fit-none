@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>fit 回 none 南</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="brand-line">fit 回 none 南</a>
+    <ul class="nav-row">
+      <li><a href="edition.html">edition</a></li>
+      <li><a href="about.html">about</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    <div class="home-poster-wrapper">
+      <a href="#" class="home-poster-link" id="homePosterLink">
+        <img src="" alt="最新一期海报" id="homePosterImg" />
+      </a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    const latest = getLatestEdition();
+    if (latest) {
+      document.getElementById('homePosterLink').href = `detail.html?id=${latest.id}`;
+      document.getElementById('homePosterImg').src = latest.poster;
+    }
+  </script>
+</body>
+</html>

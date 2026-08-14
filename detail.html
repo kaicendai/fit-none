@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>加载中...</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="brand-line">回 fit 南 none</a>
+    <ul class="nav-row">
+      <li><a href="edition.html">edition</a></li>
+      <li><a href="about.html">about</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content" id="detailMain"></main>
+
+  <script src="script.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = parseFloat(params.get('id'));   // ← 改为 parseFloat，支持浮点数 id
+    const edition = findEditionById(id);
+
+    if (edition) {
+      document.title = '#' + edition.id;
+    } else {
+      document.title = '未找到';
+    }
+
+    if (!edition) {
+      document.getElementById('detailMain').innerHTML = '<p>演出未找到</p>';
+    } else {
+      const container = document.getElementById('detailMain');
+
+      // ---------- 生成阵容 HTML ----------
+      let lineupHtml = '';
+
+      // 1. 个人艺术家
+      if (edition.lineup && edition.lineup.length > 0) {
+        edition.lineup.forEach(name => {
+          const bio = edition.bios[name] || '（暂无介绍）';
+          lineupHtml += `
+            <div style="margin-bottom:4px;">
+              <span class="artist-name" data-bio="${encodeURIComponent(bio)}">${name}</span>
+              <div class="bio-text">${bio}</div>
+            </div>
+          `;
+        });
+      }
+
+      // 2. 团体
+      if (edition.groupName) {
+        const groupName = edition.groupName;
+        const groupBio = edition.groupBio || '（暂无介绍）';
+
+        let membersHtml = '';
+        if (edition.members) {
+          if (typeof edition.members === 'string') {
+            const lines = edition.members.split('\n').filter(line => line.trim() !== '');
+            membersHtml = lines.map(line => `<div class="member-list">${line}</div>`).join('');
+          } else if (Array.isArray(edition.members)) {
+            membersHtml = `<div class="member-list">${edition.members.join(', ')}</div>`;
+          }
+        }
+
+        lineupHtml += `
+          <div class="group-wrapper">
+            <div class="group-inner">
+              <span class="artist-name" data-bio="${encodeURIComponent(groupBio)}">${groupName}</span>
+              ${membersHtml}
+            </div>
+            <div class="bio-text">${groupBio}</div>
+          </div>
+        `;
+      }
+
+      if (!lineupHtml) lineupHtml = '<div style="color:#999;">（暂无阵容）</div>';
+
+      // ---------- 节目单 ----------
+      let programHtml = '';
+      if (edition.program && edition.program.length > 0) {
+        programHtml = edition.program.map(p => `<div class="program-gray">${p}</div>`).join('');
+      } else {
+        programHtml = '<div class="program-gray">（暂无节目单）</div>';
+      }
+
+      // ---------- 中间栏 ----------
+      const weatherZh = edition.weather_zh || '';
+      const weatherEn = edition.weather_en || '';
+      const tempHigh = edition.temp_high || '';
+      const tempLow = edition.temp_low || '';
+      const humidityVal = edition.humidity || edition.humidity_old || '';
+
+      let middleHtml = '';
+      if (weatherZh || weatherEn || tempHigh || tempLow || humidityVal) {
+        middleHtml = `
+          <div>${weatherZh}</div>
+          <div>${weatherEn}</div>
+          <div class="spacer-4"></div>
+          <div>temperature</div>
+          <div>high ${tempHigh}° low ${tempLow}°</div>
+          <div class="spacer-1"></div>
+          <div>humidity</div>
+          <div>${humidityVal}%</div>
+        `;
+      } else {
+        middleHtml = `<div style="color:#999;">（暂无天气信息）</div>`;
+      }
+
+      // ---------- 右侧结构 ----------
+      const rightHtml = `
+        <div class="detail-right">
+          <div class="title-bold">回南 #${edition.id}</div>
+          <div class="title-bold">fit none # ${edition.id}</div>
+          <div class="spacer-2"></div>
+          <div>${edition.date}</div>
+          <div style="white-space: pre-wrap;">${edition.venue}</div>
+          <div class="spacer-2"></div>
+          ${lineupHtml}
+          <div class="spacer-4"></div>
+          ${programHtml}
+        </div>
+      `;
+
+      container.innerHTML = `
+        <div class="detail-grid">
+          <div class="detail-left">
+            <img src="${edition.poster}" alt="海报 #${edition.id}" />
+          </div>
+          <div class="detail-middle">
+            ${middleHtml}
+          </div>
+          ${rightHtml}
+        </div>
+      `;
+
+      // ---------- 绑定点击展开/收起 bio ----------
+      document.querySelectorAll('.artist-name').forEach(el => {
+        el.addEventListener('click', function() {
+          const parent = this.closest('.group-wrapper') || this.parentElement;
+          const bioDiv = parent.querySelector('.bio-text');
+          if (bioDiv) {
+            bioDiv.classList.toggle('open');
+          }
+        });
+      });
+    }
+  </script>
+</body>
+</html>
