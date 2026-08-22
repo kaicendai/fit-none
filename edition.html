@@ -24,26 +24,26 @@
   <script>
     const listContainer = document.getElementById('editionList');
 
-    // 移除中文字符、韩文字符和「・」
+    // 清洗函数：按空格拆分，只保留不含中文和韩文的片段
     function cleanName(name) {
-      return name.replace(/[\u4e00-\u9fa5\uAC00-\uD7AF・]/g, '').trim();
+      const parts = name.split(' ');
+      const filtered = parts.filter(part => !/[\u4e00-\u9fa5\uAC00-\uD7AF]/.test(part));
+      return filtered.join(' ').trim();
     }
 
     // 特例：保留中文的团体名
     const SPECIAL_GROUP_NAMES = ["慢龙 duo"];
 
-    // 先插入预告行（放在 #53 之前）
+    // 预告行（已更新）
     const soonDiv = document.createElement('div');
     soonDiv.className = 'soon-label';
-    soonDiv.textContent = 'soon: anne-f jacques & ryoko akama, carl stone, tim olive and more';
+    soonDiv.textContent = 'soon: Carl Stone, Tim Olive and more';
     listContainer.appendChild(soonDiv);
 
-    // 空一行（用一个空的 div 作为间隔）
     const spacerDiv = document.createElement('div');
     spacerDiv.className = 'soon-spacer';
     listContainer.appendChild(spacerDiv);
 
-    // 然后遍历数据
     editionsData.forEach(item => {
       const div = document.createElement('div');
 
@@ -51,23 +51,30 @@
         div.className = 'edition-special';
         div.textContent = item.label;
       } else {
-        // 普通条目（包括 #53 及以后）
         let displayNames = [];
+
         if (item.lineup && item.lineup.length > 0) {
           item.lineup.forEach(name => {
             const cleaned = cleanName(name);
             if (cleaned) displayNames.push(cleaned);
           });
         }
+
         if (item.groupName) {
           let cleaned;
           if (SPECIAL_GROUP_NAMES.includes(item.groupName)) {
-            cleaned = item.groupName;
+            cleaned = item.groupName; // 保留原始字符串
           } else {
             cleaned = cleanName(item.groupName);
+            // 如果原 groupName 包含 "Team"，提取 Team 及其后面的部分（如 "Team 27°"）
+            if (item.groupName.includes('Team')) {
+              const match = item.groupName.match(/Team\s*\d*°?/i);
+              if (match) cleaned = match[0];
+            }
           }
           if (cleaned) displayNames.push(cleaned);
         }
+
         const lineupEn = displayNames.length > 0 ? displayNames.join(', ') : '（暂无阵容）';
         div.className = 'edition-item';
         let nowHtml = '';

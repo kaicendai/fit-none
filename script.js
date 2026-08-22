@@ -1,9 +1,34 @@
 // ---------- 所有演出数据（按从新到旧顺序） ----------
 const editionsData = [
-  // #53
+
+  // #54
+  {
+    id: 54,
+    showNow: true,
+    lineup: ["安娜-F·雅克 anne-f jacques", "赤間涼子 Ryoko Akama", "卖卖 MAI mai", "朱松杰 Zhu Songjie"],
+    groupName: "27° 小队 Team 27°",
+    members: "安娜-F·雅克 anne-f jacques, 赤間涼子 Ryoko Akama\n卖卖 MAI mai, 朱松杰 Zhu Songjie",
+    groupBio: "摄氏度小队是为在回南系列中演奏作曲组建，取决于当天的最低气温。27° 小队将演奏 赤間涼子的一些作曲。\n\nTeam degree Celsius is the group play scores at fit none, based on the day's lowest temperature. Team 27℃ will play some of scores of Ryoko Akama.",
+    date: "20250825 20:00",
+    venue: "明室书房 ming room",
+    poster: "images/poster_54.jpg",
+    weather_zh: "多云",
+    weather_en: "cloudy",
+    temp_high: "31.5",
+    temp_low: "25.8",
+    humidity: "81",
+    program: ["anne-f jacques & Ryoko Akama (duo)", "MAI mai & Zhu Songjie (duo)", "Team 27° (quartet)"],
+    bios: {
+      "安娜-F·雅克 anne-f jacques": "从事装置、表演和音乐，住在魁北克蒙特利尔。她对声音的放大、材料之间通过倾斜发生的相互作用，以及各种装置和特殊系统的构造感兴趣。尤其关注低科技、小东西和未经打磨的声音。她还是邮政声音分发项目 crustacés tapes 和磁带厂牌 presses précaires 的运营者\n\nanne-f jacques is a sound artist based in Montreal, Canada. She is interested in amplification, oblique interactions between materials and construction of various contraptions and idiosyncratic systems. Her particular focus is on low technology, trivial objects and unpolished sounds. Anne-F is involved with Crustacés Tapes, postal sound distribution project, and Precarious Press.\n\nhttps://www.anne-fjacques.com/",
+      "赤間涼子 Ryoko Akama": "是一位韩日艺术家，从事装置、现场表演与音乐创作，现居英国哈德斯菲尔德。她的工作是将家用电器和废弃材料，与热、磁场和重力这些无形能量拼接，组成动态的机械装置。她的作品常为特定场域而作，将听觉与视觉融合为整体，营造转瞬即逝的情境，放大寂静、时间与空间\n关注相对性、文化与生态系统的本质，艺术实践探讨环境、建筑、移民、冲突与存在的流动性。她也创作并演绎另类乐谱与文本作品。她是电子音乐团体 The Lappetites（自 2000 年起）及九人乐队 a.hop 的成员，也是 ame C.I.C. 的艺术总监，支持 DIY 文化与地下艺术场景，并共同运营独立出版机构 mumei publishing 与 melange edition\n\nA Japanese-Korean working with installation, performance and composition, residing in Huddersfield, UK. Her works sculpt domestic appliances and scrap wastes with invisible energy, especially interested in heat, magnetism and gravity, into kinetic contraptions. her works are site-specific, infusing both aural / visual occurrence as one entity, creating ephemeral situations that magnify silence, time and space.\nInterested in nature of relativity, culture and ecosystem, her artistic practice examines environment, architecture, immigration, conflict and fluidity of being. She also composes and performs alternative scores and text works in collaboration with other artists and musicians worldwide. She is a member of the lappetites, electronic musician collective since 2000 and a member of the 9-piece band a.hop. She is an artistic director for ame c.i.c., supporting DIY culture and underground art/music scene. She also co-runs the independent publisher mumei publishing and melange edition.\n\nhttps://ryokoakama.com/",
+      "卖卖 MAI mai": "编剧、导演、实验音乐家。2006 年卖卖组建实验摇滚乐队 Muscle Snog，任主唱/吉他手和词曲作者，乐队 09 年兵马司发行了首张专辑 mind shop 后解散\n08 年，卖卖开始运行即兴音乐组织 R.E.S.O.，同时开始以个人身份进行自由即兴、实验音乐的尝试\n\nScreenwriter, director, and experimental musician. In 2006, Mai Mai formed the experimental rock band Muscle Snog, serving as vocalist/guitarist and songwriter. The band disbanded after releasing their debut album mind shop through Maybe Mars in 2009.\nIn 2008, Mai Mai initiated the improvisational music organization R.E.S.O. while simultaneously embarking on solo explorations of free improvisation and experimental music.\n\nhttps://maixiaoguodashi.bandcamp.com/",
+      "朱松杰 Zhu Songjie": "以吉他和电子设备演奏即兴、反馈、长音和各种声音。近期发行作品有《电声布鲁斯》《预置布鲁斯》等，在形容词和名词的间隙里摸索动词。龟音系列演出组织者，上海自由音乐联盟成员\n\nHe Performs improvisations, feedback, drones and various sounds with guitar and electronics. Recent releases include Electroacoustic Blues and Perpared Blues, navigating the space between adjectives and nouns in search of verbs. Organizer of the 龟音 concert series, member of the Free Music Collective of Shanghai."
+    }
+  },
+// #53
   {
     id: 53,
-    showNow: true,
+    //showNow: true,
     lineup: ["颜峻 yan jun"],
     groupName: "上海振荡小组 Shanghai Oscillators Group",
     members: ["卖卖 MAI mai", "鱼 Yu", "伊帆 Yifan"],
@@ -23,9 +48,13 @@ const editionsData = [
       "Shanghai Oscillators Group (trio)"
     ],
     bios: {
-      "颜峻 yan jun": "1973 年生于兰州，住在北京。使用田野录音、人声、身体、反馈、概念。做实验性的音乐，有时候不是音乐。\"我希望我是一份田野录音。\"\n\nBorn in Lanzhou in 1973, based in Beijing. Working with field recordings, voice, body, feedback, and concepts. Makes experimental music, and sometimes it's not music. \"I wish I was a piece of field recording.\"\n\nhttps://yanjun.org/about"
+      "响 Xiang": "响，住在成都。艺术工作者，演奏者。研究漂浮于时间进程和特定场域中的身体、声音及其它介质的一般性与特殊性；关注微小的噪音，个体意识，事物的本质与相互关联。移涌小组成员；2017 年创办 VITAL 实验声音艺术节；不定期组织破晓系列音乐会\n\nXiang lives in chengdu. an artist, a performer. study the generality and particularity of the body, sound and other median floating in the course of time and specific site. focus on little noises, individual consciousness, the essence and interconnectedness of things. a member of eon. found vital sounding festival in 2017, and organize daybreak concert series irregularly.",
+      "卖卖 MAI mai": "编剧、导演、实验音乐家。2006 年卖卖组建实验摇滚乐队 Muscle Snog，任主唱/吉他手和词曲作者，乐队 09 年兵马司发行了首张专辑 mind shop 后解散\n08 年，卖卖开始运行即兴音乐组织 R.E.S.O.，同时开始以个人身份进行自由即兴、实验音乐的尝试\n\nScreenwriter, director, and experimental musician. In 2006, Mai Mai formed the experimental rock band Muscle Snog, serving as vocalist/guitarist and songwriter. The band disbanded after releasing their debut album mind shop through Maybe Mars in 2009.\nIn 2008, Mai Mai initiated the improvisational music organization R.E.S.O. while simultaneously embarking on solo explorations of free improvisation and experimental music.\n\nhttps://maixiaoguodashi.bandcamp.com/",
+      "朱松杰 Zhu Songjie": "以吉他和电子设备演奏即兴、反馈、长音和各种声音。近期发行作品有《电声布鲁斯》《预置布鲁斯》等，在形容词和名词的间隙里摸索动词。龟音系列演出组织者，上海自由音乐联盟成员\n\nHe Performs improvisations, feedback, drones and various sounds with guitar and electronics. Recent releases include Electroacoustic Blues and Perpared Blues, navigating the space between adjectives and nouns in search of verbs. Organizer of the 龟音 concert series, member of the Free Music Collective of Shanghai.",
+      "projectK": "projeK 执行动态声音系统，探索机器聆听，以及存在人和非人代理互动的声音生态。在不同的环境中，这些系统关注这些关系所产生的物质生成过程。机器的多路径迭代和非量化时间跨度的人类决策同时展开，探索声音集合体中模糊化的人和自主代理之间身份边界，并观察行动、决策与声音结果如何从由生态组份构成的分布式网络中涌现\n\nprojeK implements dynamic sonic systems that explore machine listening and the sonic ecosystem where human and non-human agents become entangled. Across different environments, these systems focus on the material becoming that emerges through these relations. Concurrent machine iterations unfold across unquantized timespans of human decisions, exploring the disambiguation of the identities between human participants and autonomous agents within an assemblage, examining how actions, decisions, and sonic outcomes emerge from distributed networks of ecological components."
     }
-  },  // #52
+  },
+// #52
   {
     id: 52,
     lineup: ["响 Xiang", "卖卖 MAI mai", "朱松杰 Zhu Songjie", "projectK"],
