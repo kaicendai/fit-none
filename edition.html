@@ -24,20 +24,17 @@
   <script>
     const listContainer = document.getElementById('editionList');
 
-    // 清洗函数：按空格拆分，只保留不含中文和韩文的片段
     function cleanName(name) {
       const parts = name.split(' ');
       const filtered = parts.filter(part => !/[\u4e00-\u9fa5\uAC00-\uD7AF]/.test(part));
       return filtered.join(' ').trim();
     }
 
-    // 特例：保留中文的团体名
     const SPECIAL_GROUP_NAMES = ["慢龙 duo"];
 
-    // 预告行（已更新）
     const soonDiv = document.createElement('div');
     soonDiv.className = 'soon-label';
-    soonDiv.textContent = 'soon: Carl Stone, Tim Olive and more';
+    soonDiv.textContent = 'soon: Tim Olive and more';
     listContainer.appendChild(soonDiv);
 
     const spacerDiv = document.createElement('div');
@@ -63,10 +60,9 @@
         if (item.groupName) {
           let cleaned;
           if (SPECIAL_GROUP_NAMES.includes(item.groupName)) {
-            cleaned = item.groupName; // 保留原始字符串
+            cleaned = item.groupName;
           } else {
             cleaned = cleanName(item.groupName);
-            // 如果原 groupName 包含 "Team"，提取 Team 及其后面的部分（如 "Team 27°"）
             if (item.groupName.includes('Team')) {
               const match = item.groupName.match(/Team\s*\d*°?/i);
               if (match) cleaned = match[0];

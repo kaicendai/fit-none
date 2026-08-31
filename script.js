@@ -1,10 +1,28 @@
 // ---------- 所有演出数据（按从新到旧顺序） ----------
 const editionsData = [
 
+    // #55
+  {
+    id: 55,
+    showNow: true,
+    lineup: ["卡尔·斯通 Carl Stone"],
+    date: "20250911 22:30",
+    venue: "Wigwam",
+    poster: "images/poster_55.jpg",
+    weather_zh: "阴转小雨",
+    weather_en: "overcast to light rain",
+    temp_high: "28.5",
+    temp_low: "23.6",
+    humidity: "77",
+    program: ["Carl Stone (solo)"],
+    bios: {
+      "卡尔·斯通 Carl Stone": "卡尔·斯通是现场计算机音乐的先驱之一，自 1986 年起便在现场演出中使用计算机。他出生于加利福尼亚，如今常往返于洛杉矶和日本两地。曾在加州艺术学院师从莫顿·苏博特尼克和詹姆斯·坦尼学习作曲，自 1972 年以来几乎只专注创作电声音乐。除繁忙的演出、创作和巡演日程外，他还担任日本中京大学媒体工程系的名誉教授\n\nCarl Stone is one of the pioneers of live computer music, and has used computers in live performance since 1986. He was born in California and now divides his time between LA and Japan. He studied composition at the California Institute of the Arts with Morton Subotnick and James Tenney and has composed electro-acoustic music almost exclusively since 1972. In addition to his schedule of performance, composition and touring, he is the emeritus professor in the Department of Media Engineering at Chukyo University in Japan."
+    }
+  },
   // #54
   {
     id: 54,
-    showNow: true,
+    //showNow: true,
     lineup: ["安娜-F·雅克 anne-f jacques", "赤間涼子 Ryoko Akama", "卖卖 MAI mai", "朱松杰 Zhu Songjie"],
     groupName: "27° 小队 Team 27°",
     members: "安娜-F·雅克 anne-f jacques, 赤間涼子 Ryoko Akama\n卖卖 MAI mai, 朱松杰 Zhu Songjie",
