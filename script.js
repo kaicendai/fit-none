@@ -1,7 +1,27 @@
 // ---------- 所有演出数据（按从新到旧顺序） ----------
 const editionsData = [
 
-    // #55
+      // #56
+  {
+    id: 56,
+    showNow: true,
+    lineup: ["克林顿・沃特金斯 Clinton Watkinsa", "fractal", "projeK"],
+    date: "20250926 15:00",
+    venue: "明室书房 Ming Room",
+    poster: "images/poster_56.jpg",
+    weather_zh: "中雨转小雨",
+    weather_en: "moderate rain to light rain",
+    temp_high: "25.3",
+    temp_low: "31.2",
+    humidity: "80",
+    program: ["Clinton Watkinsa (solo)", "fractal (solo)", "projeK (solo)"],
+    bios: {
+      "克林顿・沃特金斯 Clinton Watkinsa": "克林顿・沃特金斯创作的艺术作品，旨在探讨声音与视觉信息的结合对观众所产生的影响。在他的作品中，视觉与声音元素被着重处理，通过重复、扭曲、色彩、时长和形态等元素，以极简主义的方式展现声音与视觉信息的特性、结构与规律。\n沃特金斯同时也是一名活跃的实验音乐家。他既以个人名义进行创作和表演，也作为核心成员参与各种音乐项目。他属于 “Plains” 这个极简电子即兴音乐六人组，同时还是电子噪音音乐双人组 “1000” 的一员。\n\nClinton Watkins produces artwork that investigates affects that combinations of sonic and visual information can have on an audience. The visual and sound base of his work focuses on the characteristics, structures, phenomena, and processing of sonic and visual material through the exploration of repetition, distortion, colour, duration and form distilled via a minimalist sensibility.\n\nWatkins is also a practicing experimental musician who regularly produces and performs as a solo artist and collaboratively as an active member of the minimal electronic improvisation sextet, Plains and one half of the electronic noise duo 1000.\n\nhttps://www.clintonwatkins.net.nz/",
+      "fractal": "是用电脑、磁带机、宽频接收器等设备尝试种植一些声音物种。\n迁徙的欧斑鸠，濒死的蝉，监控录像里的仓鸮，被植入像素化交配记忆的熊猫、梦里跳上房顶逃出马戏团的马，在诱捕器声波共振中死去的石首鱼，计算机牛的田野录音等等，都是合成她声音的一部分。\n\nUsing computer, tape machine, wide-band receiver and other devices, she experiments with growing some sound species.\nMigrating European turtle doves, dying cicadas, barn owls on surveillance footage, pandas implanted with pixelated memories of mating, a horse that, in a dream, leaps onto a rooftop and escapes from a circus, croakers killed by acoustic resonance from trapping devices, and field recordings of computer cows are all synthesized into her sound\n\nhttps://fractals1.bandcamp.com/",
+      "projeK": "projeK 执行动态声音系统，探索机器聆听，以及存在人和非人代理互动的声音生态。在不同的环境中，这些系统关注这些关系所产生的物质生成过程。机器的多路径迭代和非量化时间跨度的人类决策同时展开，探索声音集合体中模糊化的人和自主代理之间身份边界，并观察行动、决策与声音结果如何从由生态组份构成的分布式网络中涌现。\n\nprojeK implements dynamic sonic systems that explore machine listening and the sonic ecosystem where human and non-human agents become entangled. Across different environments, these systems focus on the material becoming that emerges through these relations. Concurrent machine iterations unfold across unquantized timespans of human decisions, exploring the disambiguation of the identities between human participants and autonomous agents within an assemblage, examining how actions, decisions, and sonic outcomes emerge from distributed networks of ecological components.\n\nhttps://youtu.be/_2D5AUu2stU"
+    }
+  },
+// #55
   {
     id: 55,
     showNow: true,
