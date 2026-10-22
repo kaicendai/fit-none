@@ -24,7 +24,7 @@ const editionsData = [
 // #55
   {
     id: 55,
-    showNow: true,
+    //showNow: true,
     lineup: ["卡尔·斯通 Carl Stone"],
     date: "20250911 22:30",
     venue: "Wigwam",
