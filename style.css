@@ -217,9 +217,13 @@ body {
   font-weight: 400;
   display: inline-block;
   margin: 2px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;   /* 下划线稍微下移，更美观 */
+  text-decoration-thickness: 1px;
 }
 
 .artist-name:hover {
+  opacity: 0.6;                 /* hover 时略微变淡，提示可点击 */
   text-decoration: underline;
 }
 
