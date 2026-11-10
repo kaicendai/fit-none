@@ -1,10 +1,32 @@
 // ---------- 所有演出数据（按从新到旧顺序） ----------
 const editionsData = [
 
-      // #56
+     // #57
+  {
+    id: 57,
+    showNow: true,
+    lineup: ["张曼琦 nefo", "Mizu^3", "梁斯怡 Siyi Liang", "卖卖 MAI mai", "鱼 Yu"],
+    date: "20251112 20:00",
+    venue: "明室书房 Ming Room",
+    poster: "images/poster_57.jpg",
+    weather_zh: "阴",
+    weather_en: "overcast",
+    temp_high: "12.5",
+    temp_low: "22",
+    humidity: "76",
+    program: ["nefo (solo)", "Mizu^3 & Siyi Liang (duo)", "MAI mai & Yu (duo)"],
+    bios: {
+      "张曼琦 nefo": "用原石作为纯律的触点。EMF (electromagnetic fields listener), shungite harmonic nets with Supercollider",
+      "Mizu^3": "一位来自黑龙江、常驻上海的声音创作者。她关注控制与失控之间的张力，以极简主义与噪音展开创作。其实践涵盖实验电子、模块合成器现场、AudioVisual 演出、声音设计及跨媒介合作\n\nMizu^3 is a Shanghai-based sound artist from Heilongjiang, China. Her work explores the tension between control and chaos through minimalism and noise. Her practice includes experimental electronic music, live modular synthesis, audiovisual performances, sound design, and interdisciplinary collaborations.",
+      "梁斯怡 Siyi Liang": "电子音乐创作者，硕士毕业于纽约大学音乐科技专业。创作聚焦于声音合成与实时处理，涵盖现场电子音乐与多声道声音作品\n\nSiyi Liang is an electronic music artist whose work focuses on sound synthesis and real-time processing, spanning live electronic music and multichannel sound works. She holds a master's degree in Music Technology from New York University.",
+      "卖卖 MAI mai": "编剧、导演、实验音乐家。2006 年卖卖组建实验摇滚乐队 Muscle Snog，任主唱 / 吉他手和词曲作者，乐队 09 年于兵马司发行首张专辑 mind shop 后解散。08 年起以个人身份进行自由即兴、实验音乐的尝试。近年主要作品“卖卖演奏披头士”系列（1、2、3，燥眠夜发行）、电子音乐“四季”系列等。目前参与意识反馈团、上海振荡小组、口欲期、上海自由音乐联盟等团体\n\nScreenwriter, director, and experimental musician. In 2006, MAI mai formed the experimental rock band Muscle Snog, as vocalist/guitarist and songwriter. The band released their debut album mind shop on Maybe Mars in 2009 before disbanding. Since 2008, MAI mai has been exploring free improvisation and experimental music as a solo artist. Recent releases include the MAI mai Plays Beatles series (1, 2, 3, released on Zoomin' Night), the electronic music \"Four Seasons\" series, and others. Currently involved in groups including Consciousness Feedback Group, Shanghai Oscillators Group, Oral Stage, and Free Music Collective of Shanghai.",
+      "鱼 Yu": "……她想说的有很多，比如这个、那个，以及这个，以一种粗鄙的方式。擦擦嘴，起身后又坐下，她佯装什么也没有发生过的样子，继续顾左右而言他\n\n……She had a lot more to say—this, that, and all of this crap, in a vulgar manner. Wiping her mouth, rising and sitting back down, she faked that it was all a non-event, continuing to talk about everything else but the point."
+    }
+  },
+   // #56
   {
     id: 56,
-    showNow: true,
+    //showNow: true,
     lineup: ["克林顿・沃特金斯 Clinton Watkinsa", "fractal", "projeK"],
     date: "20250926 15:00",
     venue: "明室书房 Ming Room",
