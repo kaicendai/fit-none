@@ -1,10 +1,30 @@
 // ---------- 所有演出数据（按从新到旧顺序） ----------
 const editionsData = [
 
-     // #57
+     // #58
+  {
+    id: 58,
+    showNow: true,
+    lineup: ["市原義己 Yoshiki Ichihara", "朱松杰 Zhu Songjie", "projeK"],
+    date: "20251130 19:30",
+    venue: "明室书房 Ming Room",
+    poster: "images/poster_58.jpg",
+    weather_zh: "晴",
+    weather_en: "sunny",
+    temp_high: "20.7",
+    temp_low: "8.7",
+    humidity: "72",
+    program: ["Yoshiki Ichihara & Zhu Songjie (duo)", "Zhu Songjie (solo)"],
+    bios: {
+      "市原義己 Yoshiki Ichihara": "他自幼便开始弹钢琴。在接触到另类摇滚后，他自学了吉他，并组建过几支乐队。经历了几次乐队解散后，他接触到了音乐制作软件库乐队，这为他打开了一扇通往不同声音创作方式的大门。受嗡鸣、氛围、具体音乐和噪音音乐所具有的自我转化潜能——以及它们对单纯追求新奇事物的抵触——而启发，他通过持续不断的试错并继续进行实验。其中部分作品（包括合作项目）已由日本厂牌 Ftarri 发行\n\nHe began playing the piano in early childhood. After discovering alternative rock, he taught himself guitar and formed several bands. Following a number of breakups, he encountered the music production software GarageBand, which opened the door to a different approach to sound-making. Inspired by the self-transformative potential of drone, ambient, musique concrète, and noise music—as well as their resistance to novelty for its own sake—he continues to experiment through an ongoing process of trial and error. Some of these works, including collaborative projects, have been released by the Japanese label Ftarri.\n\nhttp://yshk-chr.bandcamp.com/",
+      "朱松杰 Zhu Songjie": "以吉他和电子设备演奏即兴、反馈、长音和各种声音。近期发行作品有《电声布鲁斯》《预置布鲁斯》等，在形容词和名词的间隙里摸索动词。龟音系列演出组织者，上海自由音乐联盟成员\n\nHe Performs improvisations, feedback, drones and various sounds with guitar and electronics. Recent releases include Electroacoustic Blues and Perpared Blues, navigating the space between adjectives and nouns in search of verbs. Organizer of the 龟音 concert series, member of the Free Music Collective of Shanghai.\n\nhttps://zoominnight.com/artists/zhu-songjie/",
+      "projeK": "projeK 执行动态声音系统，探索机器聆听，以及存在人和非人代理互动的声音生态。在不同的环境中，这些系统关注这些关系所产生的物质生成过程。机器的多路径迭代和非量化时间跨度的人类决策同时展开，探索声音集合体中模糊化的人和自主代理之间身份边界，并观察行动、决策与声音结果如何从由生态组份构成的分布式网络中涌现\n\nprojeK implements dynamic sonic systems that explore machine listening and the sonic ecosystem where human and non-human agents become entangled. Across different environments, these systems focus on the material becoming that emerges through these relations. Concurrent machine iterations unfold across unquantized timespans of human decisions, exploring the disambiguation of the identities between human participants and autonomous agents within an assemblage, examining how actions, decisions, and sonic outcomes emerge from distributed networks of ecological components.\n\nhttps://youtu.be/_2D5AUu2stU"
+    }
+  }, 
+   // #57
   {
     id: 57,
-    showNow: true,
+    //showNow: true,
     lineup: ["张曼琦 nefo", "Mizu^3", "梁斯怡 Siyi Liang", "卖卖 MAI mai", "鱼 Yu"],
     date: "20251112 20:00",
     venue: "明室书房 Ming Room",
