@@ -1,10 +1,30 @@
 // ---------- 所有演出数据（按从新到旧顺序） ----------
 const editionsData = [
 
-     // #58
+  // #59
+  {
+    id: 59,
+    showNow: true,
+    lineup: ["约纳斯·沃斯 Jonas Vos", "projeK", "王长存 ayrtbh"],
+    date: "20251206 15:00",
+    venue: "明室书房 Ming Room",
+    poster: "images/poster_59.jpg",
+    weather_zh: "多云~ 阴",
+    weather_en: "cloudy to overcast",
+    temp_high: "28.2",
+    temp_low: "16.9",
+    humidity: "80",
+    program: ["Jonas Vos & projeK (duo)", "ayrtbh (solo)"],
+    bios: {
+      "约纳斯·沃斯 Jonas Vos": "他的音乐实践紧密呼应他对「非习语即兴」的切身关切。德里克・贝利（Derek Bailey）在 1980 年提出这个概念，使人们开始认真考虑这种实践衍生出的种种「愚蠢」和「无理」。他在前段时间凭借一张签证探索北京的（非）音乐场景。现在，他想来上海看看\n\nhis musical practice closely resonates with his personal concern with \"non-idiomatic improvisation.\" derek bailey proposed this concept in 1980, prompting people to begin taking seriously the various kinds of \"foolishness\" and \"irrationality\" that arise from this practice. some time ago, he explored Beijing's (non-)music scene with a visa. now he wants to come to shanghai and take a look.\n\nhttps://drive.google.com/drive/folders/11i-Qx3rtzIDwuXCfBZJFeMKNuPDkZcfR?usp=sharing",
+      "projeK": "projeK 执行动态声音系统，探索机器聆听，以及存在人和非人代理互动的声音生态。在不同的环境中，这些系统关注这些关系所产生的物质生成过程。机器的多路径迭代和非量化时间跨度的人类决策同时展开，探索声音集合体中模糊化的人和自主代理之间身份边界，并观察行动、决策与声音结果如何从由生态组份构成的分布式网络中涌现\n\nprojeK implements dynamic sonic systems that explore machine listening and the sonic ecosystem where human and non-human agents become entangled. Across different environments, these systems focus on the material becoming that emerges through these relations. Concurrent machine iterations unfold across unquantized timespans of human decisions, exploring the disambiguation of the identities between human participants and autonomous agents within an assemblage, examining how actions, decisions, and sonic outcomes emerge from distributed networks of ecological components.\n\nhttps://youtu.be/_2D5AUu2stU",
+      "王长存 ayrtbh": "王长存（ayrtbh）的长期艺术实践亲近于数码、网络及算法等非传统艺术语言，常援引虚拟结构直接映照人们在既定空间的运动困境。现居上海／杭州，音乐人、艺术家、软件作者，实验电子音乐及电脑编程作曲领域在中国的早期探索者之一，作品曾入选《中国声音前线》、《二十世纪音乐历史回顾》等选辑。近年着眼于网络艺术与电脑音乐\n\nWang Changcun (ayrtbh) is well versed in digital, internet-based and algorithmic languages. Since 2003, his visual and musical artworks frequently reference temporal and spatial structures that are virtual in nature, and directly reflect the conundrum of suspended motion and mobility in an intersubjective environment. Currently based in Hangzhou/Shanghai, China.\n\nhttps://sequencer.wtf/ayrtbh/"
+    }
+  },  
+   // #58
   {
     id: 58,
-    showNow: true,
+    //showNow: true,
     lineup: ["市原義己 Yoshiki Ichihara", "朱松杰 Zhu Songjie", "projeK"],
     date: "20251130 19:30",
     venue: "明室书房 Ming Room",
